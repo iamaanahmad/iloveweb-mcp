@@ -1,10 +1,14 @@
-{
+﻿{
   "compilerOptions": {
     "module": "NodeNext",
-    "target": "ES2023",
+    "moduleResolution": "NodeNext",
+    "target": "ES2022",
+    "lib": ["ES2023", "DOM"],
+    "rootDir": "src",
+    "outDir": "dist",
     "strict": true,
     "skipLibCheck": true,
-    "types": ["node"],
-    "allowImportingTsExtensions": true
-  }
+    "types": ["node"]
+  },
+  "include": ["src"]
 }

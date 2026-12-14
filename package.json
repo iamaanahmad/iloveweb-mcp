@@ -1,18 +1,56 @@
-{
-  "name": "iloveweb-mcp",
-  "version": "0.1.0",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "start": "node server.ts",
-    "test": "node --test test.mjs",
-    "check": "tsc --noEmit"
-  },
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
-    "@types/node": "^26.6.12",
-    "playwright": "^1.66.0",
-    "typescript": "^7.0.2",
-    "zod": "^4.6.7"
-  }
+﻿{
+    "name":  "iloveweb-mcp",
+    "version":  "0.2.0",
+    "description":  "MCP server that lets AI coding agents inspect, test and debug live web pages in a real browser: responsive overflow, computed CSS, accessibility, SEO, page health and screenshots.",
+    "keywords":  [
+                     "mcp",
+                     "model-context-protocol",
+                     "playwright",
+                     "web",
+                     "frontend",
+                     "css",
+                     "accessibility",
+                     "seo",
+                     "responsive",
+                     "ai-agent",
+                     "devtools"
+                 ],
+    "license":  "MIT",
+    "type":  "module",
+    "main":  "dist/index.js",
+    "bin":  {
+                "iloveweb-mcp":  "dist/index.js"
+            },
+    "files":  [
+                  "dist",
+                  "README.md",
+                  "LICENSE"
+              ],
+    "engines":  {
+                    "node":  "\u003e=20"
+                },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/iamaanahmad/iloveweb.git",
+                       "directory":  "iloveweb-mcp"
+                   },
+    "scripts":  {
+                    "build":  "tsc -p tsconfig.json",
+                    "start":  "node dist/index.js",
+                    "check":  "tsc --noEmit",
+                    "pretest":  "npm run build",
+                    "test":  "node --test \"test/*.test.mjs\"",
+                    "prepublishOnly":  "npm run build \u0026\u0026 npm test"
+                },
+    "dependencies":  {
+                         "@axe-core/playwright":  "^4.14.1",
+                         "@modelcontextprotocol/sdk":  "^1.32.2",
+                         "playwright":  "^1.66.0",
+                         "zod":  "^4.6.7"
+                     },
+    "devDependencies":  {
+                            "@types/node":  "^26.6.12",
+                            "typescript":  "^7.0.2"
+                        }
 }
+
