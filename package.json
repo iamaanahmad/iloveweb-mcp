@@ -31,9 +31,10 @@
                 },
     "repository":  {
                        "type":  "git",
-                       "url":  "git+https://github.com/iamaanahmad/iloveweb.git",
-                       "directory":  "iloveweb-mcp"
+                       "url":  "git+https://github.com/iamaanahmad/iloveweb-mcp.git"
                    },
+    "homepage":  "https://github.com/iamaanahmad/iloveweb-mcp#readme",
+    "bugs":  { "url": "https://github.com/iamaanahmad/iloveweb-mcp/issues" },
     "scripts":  {
                     "build":  "tsc -p tsconfig.json",
                     "start":  "node dist/index.js",
@@ -53,4 +54,5 @@
                             "typescript":  "^7.0.2"
                         }
 }
+
 

@@ -1,4 +1,4 @@
-# iloveweb-mcp
+﻿# iloveweb-mcp
 
 An [MCP](https://modelcontextprotocol.io) server that gives AI coding agents eyes on a live web page. It drives a real Chromium browser and reports what a front-end developer would check in DevTools: layout overflow, computed and matched CSS, accessibility, SEO, console errors, load timing and screenshots.
 
@@ -135,8 +135,8 @@ Limits you should know:
 ## Development
 
 ```sh
-git clone https://github.com/iamaanahmad/iloveweb.git
-cd iloveweb/iloveweb-mcp
+git clone https://github.com/iamaanahmad/iloveweb-mcp.git
+cd iloveweb-mcp
 npm ci
 npx playwright install chromium
 npm test        # builds, then runs unit and end-to-end tests
